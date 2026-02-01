@@ -1,0 +1,187 @@
+/* ===============================
+ GENERAL
+================================ */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+/* ===============================
+ MODELO DE CAJA
+================================ */
+.box {
+    width: 200px;
+    padding: 20px;
+    margin: 10px;
+    border: 3px solid black;
+    background-color: lightgray;
+}
+
+.inline {
+    display: inline;
+    background-color: yellow;
+    padding: 5px;
+}
+
+/* ===============================
+ POSITION
+================================ */
+.pos-static {
+    position: static;
+    background: lightblue;
+}
+
+.pos-relative {
+    position: relative;
+    left: 20px;
+    background: lightgreen;
+}
+
+.pos-absolute {
+    position: absolute;
+    top: 540px;
+    left: 300px;
+    background: orange;
+}
+
+.pos-fixed {
+    position: fixed;
+    bottom:350px;
+    right: 10px;
+    background: red;
+    color: white;
+}
+
+/* ===============================
+ FLOAT y CLEAR
+================================ */
+.float-left {
+    float: left;
+    width: 100px;
+    background: pink;
+}
+
+.float-right {
+    float: right;
+    width: 100px;
+    background: lightblue;
+}
+
+.clear {
+    clear: both;
+}
+
+/* ===============================
+ DISPLAY
+================================ */
+.display-block {
+    display: block;
+    background: lightgray;
+}
+
+.display-inline {
+    display: inline;
+    background: yellow;
+}
+
+.display-inline-block {
+    display: inline-block;
+    width: 300px;
+    background: orange;
+}
+
+/* ===============================
+ OVERFLOW
+================================ */
+.overflow-box {
+    width: 150px;
+    height: 50px;
+    border: 1px solid black;
+    overflow: auto;
+}
+
+/* ===============================
+ VISIBILITY
+================================ */
+.visible {
+    visibility: visible;
+}
+
+.hidden {
+    visibility: hidden;
+    display: inline;
+}
+
+/* ===============================
+ Z-INDEX
+================================ */
+.zindex-container {
+    position: relative;
+    height: 150px;
+}
+
+.z1 {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: blue;
+    z-index: 1;
+}
+
+.z2 {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: red;
+    left: 50px;
+    top: 100px;
+    z-index: 2;
+}
+
+/* ===============================
+ FLEXBOX
+================================ */
+.flex-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    border: 2px solid black;
+}
+
+.flex-item {
+    width: 100px;
+    height: 100px;
+    background: lightgreen;
+    margin: 10px;
+    text-align: center;
+    line-height: 100px;
+}
+
+.item1 {
+    order: 2;
+    flex-grow: 1;
+}
+
+.item2 {
+    order: 1;
+}
+
+.item3 {
+    order: 3;
+    align-self: flex-end;
+}
+
+/* ===============================
+ FLEX RESPONSIVE
+================================ */
+@media (max-width: 600px) {
+    .flex-container {
+        flex-direction: column;
+    }
+}
